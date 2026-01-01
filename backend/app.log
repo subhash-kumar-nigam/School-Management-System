@@ -1,0 +1,21 @@
+[2025-12-11T15:43:29.031] [ERROR] app - ENOENT: no such file or directory, open 'C:\PROJECTS\Novarsis\School\backend\uploads\uniforms\1765448009027-dress2.webp'
+[2025-12-12T12:56:23.394] [ERROR] app - Only JPG, JPEG, PNG, WEBP allowed
+[2025-12-12T12:56:31.122] [ERROR] app - Only JPG, JPEG, PNG, WEBP allowed
+[2025-12-12T12:57:08.458] [ERROR] app - Only JPG, JPEG, PNG, WEBP allowed
+[2025-12-12T16:29:35.708] [ERROR] app - Unexpected field
+[2025-12-12T16:29:56.721] [ERROR] app - Unexpected field
+[2025-12-12T16:34:02.292] [ERROR] app - Unexpected field
+[2025-12-12T16:38:49.960] [ERROR] app - Unexpected field
+[2025-12-12T16:39:17.665] [ERROR] app - Unexpected field
+[2025-12-12T16:39:30.036] [ERROR] app - Unexpected field
+[2025-12-12T16:40:19.691] [ERROR] app - Unexpected field
+[2025-12-12T16:42:38.681] [ERROR] app - Unexpected field
+[2025-12-12T16:42:40.187] [ERROR] app - Unexpected field
+[2025-12-12T16:44:59.539] [ERROR] app - Unexpected field
+[2025-12-12T16:45:00.707] [ERROR] app - Unexpected field
+[2025-12-12T16:45:33.469] [ERROR] app - Unexpected field
+[2025-12-12T16:45:34.657] [ERROR] app - Unexpected field
+[2025-12-12T16:48:15.493] [ERROR] app - Unexpected field
+[2025-12-13T11:52:19.362] [ERROR] app - Unexpected field
+[2025-12-13T12:35:59.212] [ERROR] app - Unexpected non-whitespace character after JSON at position 131 (line 6 column 4)
+[2025-12-13T12:36:09.038] [ERROR] app - Unexpected non-whitespace character after JSON at position 152 (line 6 column 4)
